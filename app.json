@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Dice Roller",
+    "slug": "diceroller",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0d0e12",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.hasanzafar.diceroller",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.hasanzafar.diceroller",
+      "adaptiveIcon": {
+        "backgroundColor": "#0d0e12",
+        "foregroundImage": "./assets/splash-icon.png"
+      },
+      "permissions": [
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "./plugins/withoutBackgroundAudio",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#0d0e12"
+        }
+      ]
+    ],
+    "owner": "keyfive",
+    "extra": {
+      "eas": {
+        "projectId": "a62e8164-184c-498b-892f-c682e38f92a1"
+      }
+    }
+  }
+}
